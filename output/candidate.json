@@ -1,0 +1,57 @@
+{
+    "overall_confidence": 0.91,
+    "full_name": {
+        "value": "Nikhil Akkenapally",
+        "confidence": 1.0,
+        "sources": [
+            "CSV"
+        ]
+    },
+    "email": {
+        "value": "nikhil@gmail.com",
+        "confidence": 1.0,
+        "sources": [
+            "CSV"
+        ]
+    },
+    "phone": {
+        "value": "+919876543210",
+        "confidence": 0.95,
+        "sources": [
+            "CSV"
+        ]
+    },
+    "current_company": {
+        "value": "TCS",
+        "confidence": 0.9,
+        "sources": [
+            "CSV"
+        ]
+    },
+    "skills": {
+        "value": [
+            "Java",
+            "Python",
+            "Spring Boot",
+            "MongoDB"
+        ],
+        "confidence": 0.85,
+        "sources": [
+            "Notes"
+        ]
+    },
+    "experience": {
+        "value": "2 years",
+        "confidence": 0.8,
+        "sources": [
+            "Notes"
+        ]
+    },
+    "education": {
+        "value": "B.Tech",
+        "confidence": 0.9,
+        "sources": [
+            "Notes"
+        ]
+    }
+}

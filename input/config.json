@@ -1,0 +1,38 @@
+{
+    "fields": [
+        {
+            "path": "full_name",
+            "type": "string",
+            "required": true
+        },
+        {
+            "path": "email",
+            "type": "string"
+        },
+        {
+            "path": "phone",
+            "type": "string"
+        },
+        {
+            "path": "current_company",
+            "type": "string"
+        },
+        {
+            "path": "skills",
+            "type": "list"
+        },
+        {
+            "path": "experience",
+            "type": "string"
+        },
+        {
+            "path": "education",
+            "type": "string"
+        }
+    ],
+
+    "include_confidence": true,
+    "include_provenance": true,
+
+    "on_missing": "null"
+}
